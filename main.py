@@ -1,7 +1,7 @@
 """
 This file demonstrates a COMPLETE CRUD REST API using FastAPI.
 
-Key Teaching Goals:
+Key Goals:
 1. Understand how REST maps to HTTP methods
 2. Understand request validation using Pydantic
 3. Understand response models
